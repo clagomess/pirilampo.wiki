@@ -12,5 +12,5 @@ Exemplo: /index.html#/**feature**/teste_b
 
 ### Observações:
 
-O "0" é o primeiro cenário da feature, para selecionar outros, é só seguir a sequência.
-Não funciona hint, com features que contenha espaço no nome.
+* O "0" é o primeiro cenário da feature, para selecionar outros, é só seguir a sequência.
+* Não funciona hint, com features que contenha espaço no nome.
