@@ -2,7 +2,7 @@ Para gerar um link de cenário, é necessário compilar a pasta de feature para 
 
 Após compilado, navegue até a feature desejada e anote o endereço. 
 
-Exemplo: /index.html#/**feature**/teste_b
+Exemplo: /index.html#/feature/**teste_b**
 
 ### Monte seu link:
 
